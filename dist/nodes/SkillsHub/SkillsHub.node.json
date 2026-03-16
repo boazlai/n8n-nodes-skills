@@ -1,0 +1,18 @@
+{
+    "node": "n8n-nodes-skills",
+    "nodeVersion": "1.0",
+    "codexVersion": "1.0",
+    "categories": ["Development", "Developer Tools", "AI"],
+    "resources": {
+        "credentialDocumentation": [
+            {
+                "url": "https://docs.n8n.io/integrations/builtin/credentials/github/"
+            }
+        ],
+        "primaryDocumentation": [
+            {
+                "url": "https://github.com/org/repo?tab=readme-ov-file"
+            }
+        ]
+    }
+}
